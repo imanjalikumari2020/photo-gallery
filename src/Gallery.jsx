@@ -125,6 +125,12 @@ function Gallery() {
           <p className="image-name">fun-loving</p>
       </a>
 
+      <a href="/img20.jpeg">
+        <img src="/img20.jpeg" alt="fun-loving" />
+          <p className="image-name">fun-loving</p>
+      </a>
+
+
             </LightGallery>
         </div>
     );
