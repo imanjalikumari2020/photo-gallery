@@ -1,0 +1,25 @@
+body{
+    background: #0000;
+    margin:18px;
+}
+.lg-react-element{
+    column-count: 3;
+    column-gap: 10px;
+
+}
+ img { 
+    max-width: 400px;
+    display: block;
+    padding: 5px 0px;
+ }
+a {
+  text-decoration: none;
+}
+
+a p {
+  text-align: center;
+  color: black;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 8px;
+}
